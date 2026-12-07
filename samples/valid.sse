@@ -1,0 +1,18 @@
+: made-up stream for sse-stream-check
+retry: 3000
+
+id: 1
+event: delta
+data: {"text":"Hel"}
+
+id: 2
+event: delta
+data: {"text":"lo"}
+
+event: ping
+
+data: line one
+data: line two
+
+data: [DONE]
+
