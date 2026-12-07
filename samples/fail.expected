@@ -1,0 +1,12 @@
+samples/fail.sse framing info: line endings CRLF=0 LF=11 CR=0
+samples/fail.sse fields warning: line 1: field name "Data" is not event, data, id or retry; ignored; differs only in case
+samples/fail.sse fields warning: line 3: field name "data " is not event, data, id or retry; ignored; trailing space in name
+samples/fail.sse events info: line 7: event 1 type "message" id "7" data 12 characters
+samples/fail.sse fields warning: line 8: retry value "2s" is not all ASCII digits; ignored
+samples/fail.sse events info: line 10: event 2 type "message" id "7" data 12 characters
+samples/fail.sse framing error: line 11: stream ends with an event pending and no blank line; the event is dropped
+samples/fail.sse diagnose error: stated 3 events, dispatched 2
+samples/fail.sse diagnose info: cause=keeps-last-event
+samples/fail.sse summary: events=2 empty_data=0 last_id="7" last_retry=none
+total: files=1 error=2 warning=3 info=4
+not checked: HTTP headers, chunk boundaries, reconnection, the JSON inside data

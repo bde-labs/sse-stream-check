@@ -1,0 +1,10 @@
+samples/valid.sse framing info: line endings CRLF=0 LF=18 CR=0
+samples/valid.sse events info: line 7: event 1 type "delta" id "1" data 14 characters
+samples/valid.sse events info: line 11: event 2 type "delta" id "2" data 13 characters
+samples/valid.sse events info: line 13: event type "ping" followed by a blank line with no data; nothing dispatched, type reset
+samples/valid.sse events info: line 16: event 3 type "message" id "2" data 17 characters
+samples/valid.sse events info: line 18: event 4 type "message" id "2" data 6 characters
+samples/valid.sse events info: line 18: event 4 data equals the sentinel "[DONE]"; an ordinary event to SSE
+samples/valid.sse summary: events=4 empty_data=0 last_id="2" last_retry=3000
+total: files=1 error=0 warning=0 info=7
+not checked: HTTP headers, chunk boundaries, reconnection, the JSON inside data

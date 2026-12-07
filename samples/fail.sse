@@ -1,0 +1,11 @@
+Data: {"text":"a"}
+
+data : {"text":"b"}
+
+data: {"text":"c"}
+id: 7
+
+retry: 2s
+data: {"text":"d"}
+
+data: {"text":"e"}
